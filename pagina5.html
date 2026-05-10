@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheque de Viaje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo"> Archivo Madre </div>
+            <div class="menu">
+                <a href="principal.html" class="home-btn">🏠 Inicio</a>
+                <a href="pagina1.html">Pagina 1</a>
+                <a href="pagina2.html">Página 2</a>
+                <a href="pagina3.html">Página 3</a>
+                <a href="pagina4.html">Página 4</a>
+                <a href="pagina5.html">Página 5</a>
+                <a href="pagina6.html">Página 6</a>
+                <a href="pagina7.html">Página 7</a>
+                <a href="pagina8.html">Página 8</a>
+                <a href="pagina9.html">Página 9</a>
+                <a href="pagina10.html">Página 10</a>
+            </div>
+        </nav>
+
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Monto del Cheque</h1>
+            <p>
+                Sistema para calcular los gastos
+                de un viaje de trabajo.
+            </p>
+            <div class="box">
+                <label for="dias">Número de días:</label>
+                <br><br>
+                <input type="text" id="dias">
+                <br><br><br>
+
+                <label for="hotel">Gasto diario de hotel:</label>
+                <br><br>
+                <input type="text" id="hotel">
+                <br><br><br>
+
+                <label for="comida">Gasto diario de comida:</label>
+                <br><br>
+                <input type="text" id="comida">
+                <br><br><br>
+
+                <button onclick="cheque()" class="btn">Calcular Cheque</button>
+                <br><br><br>
+                <p id="resul">Resultado</p>
+            </div>
+        </div>
+    </section>
+    <script src="./scripts/pagina1.js" defer></script>
+
+</body>
+</html>
